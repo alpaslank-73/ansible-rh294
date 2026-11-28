@@ -1,8 +1,11 @@
 ansible-navigator:
   execution-environment:
-    image: utility.lab.example.com:5000/ansible-automation-platform-25/ee-supported-rhel8:latest
+    image: utility.lab.example.com:5000/ansible-automation-platform-26/ee-supported-rhel9:latest
     pull:
       policy: missing
+    environment-variables:
+      set:
+        PYTHONWARNINGS: "ignore:TripleDES has been moved"
   playbook-artifact:
     enable: false
   mode: stdout

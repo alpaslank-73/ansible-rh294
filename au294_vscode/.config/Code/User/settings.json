@@ -1,0 +1,19 @@
+{
+    "chat.agent.enabled": false,
+    "chat.commandCenter.enabled": false,
+    "extensions.autoUpdate": false,
+    "extensions.autoCheckUpdates": false,
+    "extensions.ignoreRecommendations": true,
+    "github.copilot.editor.enableAutoCompletions": false,
+    "github.copilot.enabled": false,
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "security.workspace.trust.trustedFolders": [
+        "/home/student/"
+    ],
+    "update.mode": "none",
+    "update.showReleaseNotes": false,
+    "extensions.webWorker": false,
+    "workbench.colorTheme": "Default Light+",
+    "dev.containers.dockerComposePath": "podman-compose",
+    "dev.containers.dockerPath": "podman"
+}

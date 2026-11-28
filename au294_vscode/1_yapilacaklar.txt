@@ -1,0 +1,13 @@
+"Configuring Your Ansible Development Environment" daki adımların kabaca komut satırındaki karşılığı
+
+
+$ lab start intro-devenv
+
+$ cd ~/git-repos
+
+$ git clone http://utility.lab.example.com:3000/student/intro-devenv.git
+
+$ rsync -av ansible-rh294/au294_vscode/.config ansible-rh294/au294_vscode/.vscode ansible-rh294/au294_vscode/git-repos  ~/
+
+
+- VSCode'u aç ve "Open Folder" dedikten sonra "git-repos/intro-devenv" sonra sol alttaki yeşil ikon + orta üstteki "Reopen in Container" + ".../podman/devcontainer.json"
