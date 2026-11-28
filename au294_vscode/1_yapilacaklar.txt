@@ -7,7 +7,8 @@ $ cd ~/git-repos
 
 $ git clone http://utility.lab.example.com:3000/student/intro-devenv.git
 
-$ rsync -av ~/ansible-rh294/au294_vscode/.config ansible-rh294/au294_vscode/.vscode ansible-rh294/au294_vscode/git-repos  ~/
-
+rsync -av ~/ansible-rh294/au294_vscode/git-repos/intro-devenv/.vscode  ~/git-repos/intro-devenv
+rsync -av ~/ansible-rh294/au294_vscode/.config/Code/User/settings.json ~/.config/Code/User
+rsync -av ~/ansible-rh294/au294_vscode/git-repos/intro-devenv/.devcontainer ~/git-repos/intro-devenv
 
 - VSCode'u aç ve "Open Folder" dedikten sonra "git-repos/intro-devenv" sonra sol alttaki yeşil ikon + orta üstteki "Reopen in Container" + ".../podman/devcontainer.json"
