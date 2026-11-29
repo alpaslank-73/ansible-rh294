@@ -6,6 +6,8 @@ ansible-navigator:
     environment-variables:
       set:
         PYTHONWARNINGS: "ignore:TripleDES has been moved"
+  logging:
+    file: /tmp/ansible-navigator.log
   playbook-artifact:
     enable: false
   mode: stdout
